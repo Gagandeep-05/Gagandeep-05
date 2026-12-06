@@ -1,26 +1,25 @@
 # Gagandeep Singh
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./request-trace.png">
-  <img src="./request-trace.gif" alt="Gagandeep Singh, backend developer. An illustrative HTTP request moves through the client, authentication, API, and data store, then returns a JSON response.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./arcade-still.png">
+  <img src="./arcade-runner.gif" alt="Request Runner, an original pixel-art arcade scene. A character collects JavaScript, API, and database checkpoints, then returns 200 OK.">
 </picture>
 
-## I like following a request past the UI
+## PLAYER 01 / Overview
 
-Who can make the request? What happens when it arrives twice? What would I log to make the failure easy to debug? Those are the questions that got me interested in backend development.
+I’m a **backend-focused developer** studying Information Technology. I like the parts you don’t see in the UI: who gets access, what happens when requests pile up, and how to trace a failure without guessing.
 
-I’m a **B.Tech Information Technology student at Lovely Professional University**. During my internship at **VanillaKart**, I worked with a team on a MERN application and implemented JWT authentication and role-based access control. I work primarily in JavaScript, practice data structures in C++, and am exploring Go.
+At **VanillaKart**, I worked on a MERN application with a team and implemented JWT authentication and role-based access control. JavaScript is my main language, C++ is my pick for data structures, and I’m learning Go to see how it approaches concurrency.
 
-## My stack, by layer
+## INVENTORY / Tech stack
 
-| Layer | What I use |
-| --- | --- |
-| **API** | JavaScript · Node.js · Express.js · REST |
-| **Data** | MongoDB · PostgreSQL |
-| **Interface** | React · HTML · CSS · Tailwind CSS |
-| **Workflow** | Git · GitHub · Postman · VS Code |
-| **Learning and practice** | Go · C++ for algorithms |
+![Tech stack logos: JavaScript, Node.js, Express, MongoDB, PostgreSQL, React, Tailwind CSS, C++, Go, Git, GitHub, and Postman](./tech-inventory.png)
 
-**On my radar:** background jobs, request concurrency, and figuring out how systems behave once they stop working perfectly.
+**Backend:** Node.js · Express · REST APIs  
+**Data:** MongoDB · PostgreSQL  
+**Frontend:** React · HTML · CSS · Tailwind CSS  
+**Tools:** Git · GitHub · Postman · VS Code
 
-[Connect on LinkedIn](https://www.linkedin.com/in/gagandeep-/)
+**Next level:** Background jobs, concurrency, and writing APIs I can actually debug when they fail.
+
+[LinkedIn](https://www.linkedin.com/in/gagandeep-/) · [Logo artwork: Simple Icons](https://simpleicons.org/)
