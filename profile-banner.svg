@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180" role="img" aria-labelledby="title desc">
+  <title id="title">Gagandeep Singh</title><desc id="desc">Backend developer. Node.js, Express, MongoDB, React.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#152642"/></linearGradient></defs>
+  <style>
+    .pulse{animation:pulse 3.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pulse{0%,100%{opacity:.27;transform:scale(.85)}50%{opacity:.65;transform:scale(1.12)}}
+    @media (prefers-reduced-motion: reduce){.pulse{animation:none}}
+  </style>
+  <rect width="960" height="180" rx="18" fill="url(#bg)"/>
+  <path d="M740 0v180M780 0v180M820 0v180M860 0v180M900 0v180M940 0v180M720 45h240M720 85h240M720 125h240M720 165h240" stroke="#34445d" opacity=".36"/>
+  <circle cx="838" cy="90" r="29" fill="#5eead4" class="pulse"/><circle cx="838" cy="90" r="10" fill="#5eead4"/>
+  <path d="M884 61l19 29-19 29m-96-58l-19 29 19 29" fill="none" stroke="#5eead4" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  <text x="48" y="61" fill="#5eead4" font-family="monospace" font-size="15" letter-spacing="3">BACKEND / FULL STACK</text>
+  <text x="45" y="113" fill="#f4f8ff" font-family="system-ui, sans-serif" font-weight="700" font-size="46">Gagandeep Singh</text>
+  <text x="48" y="148" fill="#b9c9dd" font-family="monospace" font-size="16">Node.js  /  Express  /  MongoDB  /  React</text>
+</svg>
