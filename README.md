@@ -1,16 +1,15 @@
-## Hi there 👋
+# Gagandeep Singh
 
-<!--
-**Gagandeep-05/Gagandeep-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Backend and full-stack development](./profile-banner.svg)
 
-Here are some ideas to get you started:
+I’m a CSE student focused on backend and full-stack development. I work mainly with Node.js, Express, MongoDB, and React, and practice data structures and algorithms in C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What to look at |
+| --- | --- |
+| [JanAwaaz](https://github.com/Gagandeep-05/JAN-AWAAZ) | Voice-first civic grievance prototype with structured intake, authority suggestions, and ticket tracking. [Demo walkthrough](https://youtu.be/oYZqaf0r9tk) |
+| [CineTrack](https://github.com/Gagandeep-05/cineTrack) | MERN movie and TV watchlist with authentication and an Express API. |
+| [Node.js practice](https://github.com/Gagandeep-05/NodeJs) | Small exercises on streams, events, Express middleware, sessions, and Socket.IO. |
+
+[LinkedIn](https://linkedin.com/in/gagandeep-/)
