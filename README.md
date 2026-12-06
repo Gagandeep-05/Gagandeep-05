@@ -1,15 +1,26 @@
 # Gagandeep Singh
 
-![Backend and full-stack development](./profile-banner.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./request-trace.png">
+  <img src="./request-trace.gif" alt="Gagandeep Singh, backend developer. An illustrative HTTP request moves through the client, authentication, API, and data store, then returns a JSON response.">
+</picture>
 
-I’m a CSE student focused on backend and full-stack development. I work mainly with Node.js, Express, MongoDB, and React, and practice data structures and algorithms in C++.
+## I like following a request past the UI
 
-## Selected projects
+Who can make the request? What happens when it arrives twice? What would I log to make the failure easy to debug? Those are the questions that got me interested in backend development.
 
-| Project | What to look at |
+I’m a **B.Tech Information Technology student at Lovely Professional University**. During my internship at **VanillaKart**, I worked with a team on a MERN application and implemented JWT authentication and role-based access control. I work primarily in JavaScript, practice data structures in C++, and am exploring Go.
+
+## My stack, by layer
+
+| Layer | What I use |
 | --- | --- |
-| [JanAwaaz](https://github.com/Gagandeep-05/JAN-AWAAZ) | Voice-first civic grievance prototype with structured intake, authority suggestions, and ticket tracking. [Demo walkthrough](https://youtu.be/oYZqaf0r9tk) |
-| [CineTrack](https://github.com/Gagandeep-05/cineTrack) | MERN movie and TV watchlist with authentication and an Express API. |
-| [Node.js practice](https://github.com/Gagandeep-05/NodeJs) | Small exercises on streams, events, Express middleware, sessions, and Socket.IO. |
+| **API** | JavaScript · Node.js · Express.js · REST |
+| **Data** | MongoDB · PostgreSQL |
+| **Interface** | React · HTML · CSS · Tailwind CSS |
+| **Workflow** | Git · GitHub · Postman · VS Code |
+| **Learning and practice** | Go · C++ for algorithms |
 
-[LinkedIn](https://linkedin.com/in/gagandeep-/)
+**On my radar:** background jobs, request concurrency, and figuring out how systems behave once they stop working perfectly.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/gagandeep-/)
